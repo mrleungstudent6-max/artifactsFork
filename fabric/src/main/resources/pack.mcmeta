@@ -1,0 +1,52 @@
+{
+  "pack": {
+    "description": "Artifacts' resources",
+    "min_format": 82,
+    "max_format": 2147483647
+  },
+  "fabric:overlays": {
+    "entries": [
+      {
+        "directory": "overlay_add_face_slot",
+        "condition": {
+          "condition": "artifacts:config_value",
+          "value": "general.slots.addFaceSlot"
+        }
+      },
+      {
+        "directory": "overlay_remove_slot_restrictions",
+        "condition": {
+          "condition": "artifacts:config_value",
+          "value": "general.slots.removeSlotRestrictions"
+        }
+      },
+      {
+        "directory": "overlay_disable_curios",
+        "condition": {
+          "condition": "fabric:not",
+          "value": {
+            "condition": "artifacts:config_value",
+            "value": "general.slots.enableCuriosCompat"
+          }
+        }
+      },
+      {
+        "directory": "overlay_disable_trinkets",
+        "condition": {
+          "condition": "fabric:not",
+          "value": {
+            "condition": "artifacts:config_value",
+            "value": "general.slots.enableTrinketsCompat"
+          }
+        }
+      },
+      {
+        "directory": "overlay_allow_durability_enchantments",
+        "condition": {
+          "condition": "artifacts:config_value",
+          "value": "general.durability.allowDurabilityEnchantments"
+        }
+      }
+    ]
+  }
+}

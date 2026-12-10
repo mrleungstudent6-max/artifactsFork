@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "condition": {
+        "type": "artifacts:artifact_rarity_adjusted_chance",
+        "default_probability": 0.15
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/charm_of_shrinking"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/warp_drive"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/withered_bracelet"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/strider_shoes"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "artifacts:inject/chests/simple_dungeon"
+}

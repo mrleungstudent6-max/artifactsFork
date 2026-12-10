@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": [
+    "${mod_author}"
+  ],
+  "contact": {
+    "homepage": "${homepage}",
+    "sources": "${sources}",
+    "issues": "${issue_tracker}"
+  },
+  "license": "${license}",
+  "icon": "assets/artifacts/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "artifacts.fabric.ArtifactsFabric"
+    ],
+    "client": [
+      "artifacts.fabric.ArtifactsFabricClient"
+    ],
+    "modmenu": [
+      "artifacts.fabric.integration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "artifacts.common.mixins.json",
+    "artifacts.fabric.mixins.json"
+  ],
+  "depends": {
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version_range_fabric}",
+    "java": ">=${java_version}"
+  },
+  "suggests": {
+    "trinkets_updated": "*",
+    "cloth-config": "*",
+    "modmenu": "*"
+  },
+  "custom": {
+    "cardinal-components": [
+      "artifacts:swim_data",
+      "artifacts:ability_toggles"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pack": {
+    "description": "Artifacts' resources",
+    "min_format": 82,
+    "max_format": 2147483647
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "overlay_add_face_slot",
+        "min_format": 82,
+        "max_format": 2147483647,
+        "neoforge:conditions": [
+          {
+            "type": "artifacts:config_value",
+            "value": "general.slots.addFaceSlot"
+          }
+        ]
+      },
+      {
+        "directory": "overlay_remove_slot_restrictions",
+        "min_format": 82,
+        "max_format": 2147483647,
+        "neoforge:conditions": [
+          {
+            "type": "artifacts:config_value",
+            "value": "general.slots.removeSlotRestrictions"
+          }
+        ]
+      },
+      {
+        "directory": "overlay_disable_curios",
+        "min_format": 82,
+        "max_format": 2147483647,
+        "neoforge:conditions": [
+          {
+            "type": "neoforge:not",
+            "value": {
+              "type": "artifacts:config_value",
+              "value": "general.slots.enableCuriosCompat"
+            }
+          }
+        ]
+      },
+      {
+        "directory": "overlay_disable_trinkets",
+        "min_format": 82,
+        "max_format": 2147483647,
+        "neoforge:conditions": [
+          {
+            "type": "neoforge:not",
+            "value": {
+              "type": "artifacts:config_value",
+              "value": "general.slots.enableTrinketsCompat"
+            }
+          }
+        ]
+      },
+      {
+        "directory": "overlay_allow_durability_enchantments",
+        "min_format": 82,
+        "max_format": 2147483647,
+        "neoforge:conditions": [
+          {
+            "type": "artifacts:config_value",
+            "value": "general.durability.allowDurabilityEnchantments"
+          }
+        ]
+      }
+    ]
+  }
+}
